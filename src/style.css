@@ -1,0 +1,6 @@
+@import url(./css/header.ccs);
+@import url(./css/hero.css);
+@import url(./css/footer.css);
+body{
+  background: blue;
+}
